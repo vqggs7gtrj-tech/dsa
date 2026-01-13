@@ -1,0 +1,460 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #2f51a8;
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* App Container */
+.app {
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  /* Portrait frame */
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 28px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px 18px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand {
+  font-weight: 700;
+  color: #2f51a8;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  background: #35a82f;
+  border-radius: 50%;
+}
+
+.status-text {
+  font-size: 12px;
+  color: #35a82f;
+  font-weight: 500;
+}
+
+.menu {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2f51a8;
+}
+
+.brand-stack {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.brand-sub {
+  font-size: 12px;
+  color: #6b6b6b;
+  font-weight: 400;
+}
+
+/* Base Card Style */
+.card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 3px 10px 15px rgba(0, 102, 255, 0.1);
+}
+
+/* Profile Card */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #2f51a8;
+}
+
+.profile-header h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f1f1f;
+}
+
+.profile-header p {
+  font-size: 12px;
+  color: #6b6b6b;
+}
+
+.profile-card h1 {
+  font-size: 26px;
+  line-height: 1.25;
+  color: #2f51a8;
+  margin-bottom: 5px;
+}
+
+.profile-header.center {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.avatar.large {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #2f51a8; /* subtle accent */
+}
+
+.description {
+  font-size: 14px;
+  color: #4f4f4f;
+  line-height: 1.6;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.label i {
+  font-size: 15px;
+  color: #2f51a8;
+}
+
+/* Image Card */
+.image-card {
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+  border-radius: 22px;
+}
+
+.image-card img {
+  width: 100%;
+  max-height: 70px;   /* adjust this value */
+  object-fit: contain; /* NOT cover */
+  background: #ffffff;
+}
+
+
+.image-name {
+  position: absolute;
+  top: 7px;
+  left: 14px;
+  font-size: 8px;
+  font-weight: 500;
+  color: #2f51a8;
+  background: #ffffff;
+  padding: 6px 12px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+/* Awards Card */
+.awards-card h2 {
+  font-size: 24px;
+  line-height: 1.25;
+  color: #2f51a8;
+  margin-bottom: 12px;
+}
+
+.awards-card p {
+  font-size: 14px;
+  color: #4f4f4f;
+  line-height: 1.6;
+}
+
+.contacts-card h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.contact-list li:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-size: 13px;
+  color: #6b6b6b;
+}
+
+.value {
+  font-size: 13px;
+  font-weight: 500;
+  color: #2f51a8; /* subtle accent */
+}
+
+/* Save Contact Button Styling */
+.btn-save-contact {
+  display: inline-block;
+  width: 100%;
+  padding: 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2f51a8, #5561e0); /* purple-blue gradient */
+  border: none;
+  border-radius: 18px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(47, 81, 168, 0.3);
+}
+
+.btn-save-contact:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(47, 81, 168, 0.35);
+}
+
+.btn-save-contact:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 15px rgba(47, 81, 168, 0.3);
+}
+
+/* Softer link color inside contact cards */
+.contacts-card a {
+  color: #2f51a8;           /* same as your accent */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Subtle hover */
+.contacts-card a:hover {
+  text-decoration: underline;
+  opacity: 0.85;
+}
+
+/* Prevent visited links turning purple */
+.contacts-card a:visited {
+  color: #2f51a8;
+}
+
+/* 🔒 Locked State */
+.locked {
+  position: relative;
+}
+
+.blurred {
+  filter: blur(6px);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Overlay */
+.lock-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  z-index: 2;
+}
+
+.lock-overlay i {
+  font-size: 32px;
+  color: #2f51a8;
+}
+
+.unlock-btn {
+  padding: 8px 16px;
+  border-radius: 14px;
+  border: none;
+  background: #2f51a8;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Passcode Modal */
+.passcode-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.passcode-box {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  width: 260px;
+  text-align: center;
+}
+
+.passcode-box input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.passcode-box button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 14px;
+  border: none;
+  background: #2f51a8;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.exit-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.exit-btn:hover {
+  background: #ff1a1a;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  display: none;
+}
+
+#loading-screen {
+  position: fixed;
+  inset: 0;
+  background: #2f51a8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  opacity: 1;                /* start fully visible */
+  transition: opacity 0.6s ease; /* smooth fade */
+}
+
+#loading-screen.hide {
+  opacity: 0;
+  pointer-events: none;      /* prevent clicks while fading */
+}
+
+/* Optional: shrink the logo slightly on fade */
+#loading-screen.hide .logo-wrapper {
+  transform: scale(0.92);
+  transition: transform 0.6s ease;
+}
+
+/* Blurred blue background */
+.blur-bg {
+  position: absolute;
+  inset: 0;
+  background: #2f51a8;
+  filter: blur(14px);
+  transform: scale(1.1);
+}
+
+/* Logo container */
+.logo-wrapper {
+  position: relative;
+  z-index: 2;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+
+  /* Animate rise, morph, and size */
+  animation: riseMorphScale 2s forwards ease-in-out;
+}
+
+/* Image inside stays centered */
+.logo-wrapper img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* Keyframes using scale instead of width/height */
+@keyframes riseMorphScale {
+  0% {
+    transform: translateY(0) scaleX(1) scaleY(1);
+    border-radius: 50%;
+  }
+  100% {
+    transform: translateY(-300px) scaleX(2) scaleY(0.50); /* final width taller/wider */
+    border-radius: 12px;
+  }
+}
